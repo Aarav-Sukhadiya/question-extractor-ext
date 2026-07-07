@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Question Extractor",
+  "version": "1.0",
+  "description": "Injects a button to extract multiple-choice questions and options to the clipboard.",
+  "permissions": [
+    "clipboardWrite"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
