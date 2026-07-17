@@ -1,14 +1,17 @@
 {
   "manifest_version": 3,
   "name": "Question Extractor",
-  "version": "1.0",
-  "description": "Injects a button to extract multiple-choice questions and options to the clipboard.",
+  "version": "1.1",
+  "description": "Add a button to extract multiple-choice question and options to the clipboard.",
   "permissions": [
     "clipboardWrite"
   ],
   "content_scripts": [
     {
-      "matches": ["<all_urls>"],
+      "matches": [
+        "*://*.scaler.com/*",
+        "*://*.study.iitm.ac.in/*"
+      ],
       "js": ["content.js"],
       "run_at": "document_idle"
     }
