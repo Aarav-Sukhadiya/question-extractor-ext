@@ -4,7 +4,7 @@ A lightweight browser extension designed to extract multiple-choice questions (M
 
 Many online assessment tools use custom frameworks (like Angular) that block standard text highlighting and copying. This extension injects a floating, draggable button that bypasses these restrictions, neatly formatting the question and options into Markdown, and copying them directly to your system clipboard.
 
-**Please note: Currently, this extension is only working with the IIT Madras website (https://ds.study.iitm.ac.in/student_dashboard/).**
+**Please note: Currently, this extension only works on IIT Madras SEEK (https://seek.onlinedegree.iitm.ac.in).**
 
 ## Features
 * **One-Click Extraction:** Grabs the question text and all associated options.

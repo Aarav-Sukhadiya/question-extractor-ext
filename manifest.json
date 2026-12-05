@@ -9,8 +9,7 @@
   "content_scripts": [
     {
       "matches": [
-        "*://*.scaler.com/*",
-        "*://*.study.iitm.ac.in/*"
+        "*://seek.onlinedegree.iitm.ac.in/*"
       ],
       "js": ["content.js"],
       "run_at": "document_idle"
